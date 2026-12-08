@@ -1,0 +1,38 @@
+# Backend secrets (DB password, JWT secret) — never commit
+hrms/src/main/resources/application-secrets.properties
+
+# Uploaded resumes (personal data, created at runtime)
+hrms/uploads/
+uploads/
+
+# Local env files
+.env
+.env.*
+!.env.example
+*.local
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Backend build output
+hrms/target/
+*.class
+*.jar
+*.war
+hs_err_pid*
+replay_pid*
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
